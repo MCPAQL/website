@@ -1,9 +1,15 @@
 [
   {
-    "title": "MCP-AQL Portal Home",
+    "title": "MCP-AQL Home",
     "url": "/index.html",
-    "excerpt": "Public draft portal overview, launch posture, repository map, and start-here navigation.",
-    "keywords": ["home", "overview", "public draft", "portal", "launch"]
+    "excerpt": "Compare discrete tools with CRUDE endpoints, see token costs and start building an MCP-AQL adapter.",
+    "keywords": ["home", "overview", "CRUDE", "token efficiency", "quickstart"]
+  },
+  {
+    "title": "Adapter Studio",
+    "url": "/studio-coming-soon/",
+    "excerpt": "Studio is coming soon. Generate an adapter locally from the GitHub MCP example schema.",
+    "keywords": ["studio", "adapter generator", "quickstart", "tools"]
   },
   {
     "title": "Case Study: GitHub MCP — Measured Comparison",

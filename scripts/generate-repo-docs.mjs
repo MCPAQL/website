@@ -743,6 +743,7 @@ function wrapMirrorDocPage({ config, doc, navGroups, navSequence, bodyHtml, tocE
           <span class="search-count" data-search-count></span>
           <ul class="search-results" data-search-results hidden></ul>
         </form>
+        <a class="spec-link" href="https://mcpaql.org">← Read the Spec</a>
       </nav>
     </div>
   </header>
@@ -798,6 +799,7 @@ ${tocHtml ? `\n${indentBlock(tocHtml, 8)}\n` : ""}
     <div class="container">
       <p>&copy; 2026 DollhouseMCP Inc. d/b/a Dollhouse Research. MCP-AQL public draft documentation portal.</p>
       <div class="footer-links">
+        <a href="https://mcpaql.org">Read the spec at mcpaql.org ↗</a>
         ${renderFooterLinks(config.footerLinks, doc.outputRel)}
       </div>
     </div>
@@ -866,6 +868,7 @@ function wrapMirrorIndexPage(config, navGroups) {
           <span class="search-count" data-search-count></span>
           <ul class="search-results" data-search-results hidden></ul>
         </form>
+        <a class="spec-link" href="https://mcpaql.org">← Read the Spec</a>
       </nav>
     </div>
   </header>
@@ -917,6 +920,7 @@ function wrapMirrorIndexPage(config, navGroups) {
     <div class="container">
       <p>&copy; 2026 DollhouseMCP Inc. d/b/a Dollhouse Research. MCP-AQL public draft documentation portal.</p>
       <div class="footer-links">
+        <a href="https://mcpaql.org">Read the spec at mcpaql.org ↗</a>
         ${renderFooterLinks(config.footerLinks, config.indexOutputRel)}
       </div>
     </div>
